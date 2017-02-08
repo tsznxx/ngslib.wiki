@@ -354,8 +354,3 @@ chr1    134212701       134230065       NM_001195025    0.00    .       0       
 chr1    134212701       134230065       NM_028778       0.00    .       0       +       134212806       134228958
 chr1    33510655        33726603        NM_008922       0.00    .       1       -       33510930        33725856
 </pre>
-
-
-<div class="footer">
-    &copy; 2017, Yunfei Wang (yfwang0405ATgmail.com), The University of Texas MD Anderson Cancer Center
-</div>
