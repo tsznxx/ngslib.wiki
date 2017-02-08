@@ -3,12 +3,14 @@
 </td></tr></table>
 
 ## [NGSLib](Home)
-<pre>
+
 **Data format**
+
   [Bed](Bed)
   [GeneBed](GeneBed)
   [Seq](Seq)
   [Fasta](Seq)
+
 
 **Data structure**
   [BedList](BedList)
@@ -33,9 +35,10 @@
   [ChIP_Project](ChIP_Project)
 
 **Utils**
-  [Utils](Utils)
+<pre>  [Utils](Utils)<pre>
 
 **Scripts**
+<pre>
   [Align2Seq](Align2Seq)
   [Seq Utils](SeqUtils)
   [Bed Utils](BedUtils)
