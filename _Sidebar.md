@@ -6,51 +6,46 @@
 
 **Data format**
 
-  [Bed](Bed)
-  [GeneBed](GeneBed)
-  [Seq](Seq)
-  [Fasta](Seq)
+- [Bed](Bed)
+- [GeneBed](GeneBed)
+- [Seq](Seq)
+- [Fasta](Seq)
 
 
 **Data structure**
-  [BedList](BedList)
-  [BedMap](BedMap)
-  [GeneBedList](GeneBedList)
+- [BedList](BedList)
+- [BedMap](BedMap)
+- [GeneBedList](GeneBedList)
 
 **File handler**
-  [FastaFile](FastaFile)
-  [TwoBitFile](TwoBitFile)
-  [BigWigFile](BigWigFile)
+- [FastaFile](FastaFile)
+- [TwoBitFile](TwoBitFile)
+- [BigWigFile](BigWigFile)
 
 **IO**
-  [stringFile](stringFile)
-  [mFile](mFile)
-  [IO](IO)
-  [BioReader](BioReader)
+- [stringFile](stringFile)
+- [mFile](mFile)
+- [IO](IO)
+- [BioReader](BioReader)
 
 **DB**
-  [DB](DB)
+- [DB](DB)
 
 **Pipeline**
-  [ChIP_Project](ChIP_Project)
+- [ChIP_Project](ChIP_Project)
 
 **Utils**
-<pre>  [Utils](Utils)<pre>
+- [Utils](Utils)
 
 **Scripts**
-<pre>
-  [Align2Seq](Align2Seq)
-  [Seq Utils](SeqUtils)
-  [Bed Utils](BedUtils)
-  [GeneBed Utils](GeneBedUtils)
-  [wBedToFasta](BedToFasta)
-  [wBedExtend](BedExtend)
-  [wSamToWig](SamToWig)
-</pre>
-
+- [Align2Seq](Align2Seq)
+- [Seq Utils](SeqUtils)
+- [Bed Utils](BedUtils)
+- [GeneBed Utils](GeneBedUtils)
+- [wBedToFasta](BedToFasta)
+- [wBedExtend](BedExtend)
+- [wSamToWig](SamToWig)
 
 ## Friend Links
-<pre>
-[Bam2X](http://bam2xwiki.appspot.com)
-[ngslib github](https://github.com/tsznxx)
-</pre>
+- [Bam2X](http://bam2xwiki.appspot.com)
+- [ngslib github](https://github.com/tsznxx)
