@@ -131,8 +131,8 @@ Definition of **Fastq** class:
 1. **Example:** create a Fastq sequence and print it.
 <pre><code>&gt; tfastq = Fastq("HWI-ST1113_0169:4:1101:4037:2446#CGATGT/1", "CTATAGGAGTGCAACAATACCCGATGAGCTGTGGAG", qual="abbeeeeegggggihiiiiihiihiihhiihfhiii")
 &gt; print tfastq
-&gt; print "Fastq->Fasta:"
-&gt; print Fasta.\_\_str\_\_(tfastq)
+&gt; print "Fastq->Fasta:",
+&gt; print Fasta.__str__(tfastq)
 </code></pre>
 Output:
 <pre>
