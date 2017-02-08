@@ -1,6 +1,3 @@
-date: 2014-07-22 17:03:59
-name: ngslib
----
 # NOTE
 
 NGSLib is currently immigrating from wLib. "import wLib" will be replaced by "import ngslib". 
@@ -84,8 +81,8 @@ This package is based on Python 2.6 or 2.7. This package has been tested on Cent
 
 # Citation
 
-- Please cite [http://ngslib.appspot.com](http://ngslib.appspot.com).
+- Please cite [https://pypi.python.org/pypi/ngslib](https://pypi.python.org/pypi/ngslib).
 
 <div class="footer">
-    &copy; 2013, Yunfei Wang (yfwang0405ATgmail.com), The University of Texas at Dallas
+    &copy; 2017, Yunfei Wang (yfwang0405ATgmail.com), The University of Texas MD Anderson Cancer Center
 </div>
