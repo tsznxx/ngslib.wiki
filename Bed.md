@@ -1,11 +1,11 @@
 # Bed
 
 - **[Bed format](http://genome.ucsc.edu/FAQ/FAQformat.html#format1)** provides a flexible way to define the data lines that are displayed in an annotation track. 
-- **Bed** has three required fields and 9 optional fields. For computation convenience, we usually use Bed3, Bed6 and Bed12 indicate Bed with different number of fields.
+- **Bed** has three required fields and 9 optional fields. For computation convenience, we usually use Bed3, Bed6 and Bed12 indicate Bed with a different number of fields.
 
 **Structure of Bed and its derived classes:**
 <table align='center'><tr><td>
-[[https://github.com/tsznxx/imgs/upload/master/ngslib/bed0.jpg]]
+![bedstruct](https://github.com/tsznxx/imgs/tree/master/ngslib/bed0.jpg)
 </td></tr></table>
 
 # Bed3
