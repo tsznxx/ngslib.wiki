@@ -82,7 +82,3 @@ This package is based on Python 2.6 or 2.7. This package has been tested on Cent
 # Citation
 
 - Please cite [https://pypi.python.org/pypi/ngslib](https://pypi.python.org/pypi/ngslib).
-
-<div class="footer">
-    &copy; 2017, Yunfei Wang (yfwang0405ATgmail.com), The University of Texas MD Anderson Cancer Center
-</div>
