@@ -5,7 +5,7 @@
 
 **Structure of Bed and its derived classes:**
 <table align='center'><tr><td>
-![bedstruct](https://github.com/tsznxx/imgs/tree/master/ngslib/bed0.jpg)
+[[https://github.com/tsznxx/imgs/blob/master/ngslib/Bed0.jpg|bedstruct]]
 </td></tr></table>
 
 # Bed3
