@@ -2,7 +2,7 @@
 
 </td></tr></table>
 
-## [NGSLib](ngslib)
+## [NGSLib](Home)
 <pre>
 **Data format**
   [Bed](Bed)
