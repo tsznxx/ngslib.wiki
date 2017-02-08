@@ -1,5 +1,5 @@
 <table align=center><tr><td>
-[[Image:AMIfv95Y-CJI6qf6YbRftRKnhz0nVZRbajeNzPWIT5B6PFKxe24iKfxrsCwDbfZQkbDQ0eaBxX16PiTTWSLDLTVjlty7vSUt9zkSoKXH6YDzBWVvX4HzVS7WzL82tlCVjsgLGPJR62y3lagV9xnwLgEmBTOkSQTu9g;size=200]]
+
 </td></tr></table>
 
 ## [NGSLib](ngslib)
