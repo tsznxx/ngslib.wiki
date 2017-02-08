@@ -1,7 +1,3 @@
-# NOTE
-
-NGSLib is currently immigrating from wLib. "import wLib" will be replaced by "import ngslib". 
-
 # NGSLib
 
 - **ngslib** is a Python based package aims in Next-Generation Sequencing Analysis.
