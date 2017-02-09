@@ -8,27 +8,27 @@
 Definition of **BioReader** class:
 <pre>
 <code>def BioReader(infile,ftype=None, **kwargs):
-        '''
-        Read most of the iterative biological files into Python objects.
-        Usage:
-            for item in IO.BioReader(infile, sep="\t", skip=10, mask="#"):
-                print item
-        Parameters:
-            ftype: default(None), Bed, Gene/GeneBed/Tab/GenePred, wig/bigwig and sam/bam. Convert line(s) into an object or a vector of strings.
-            sep: character that separate each column, default("\t").
-            skip: numeric, default 0. Skip first n lines.
-            mask: character, default "#". Mask lines start with "#".
-        Output:
-            By default, it returns a vector of strings split by 'sep'.
-            For any text file has at least chrom, start and stop, the 'ftype' can be provided as the indices of the Bed elements, such as "2;3;1;-;4;6". "-" indicates missing values.
-            Other file types are converted to Python objects such Bed, GeneBed and SAM.
-            NOTE: Set "ftype= None" for any text files if you don't want to convert them to objects, such as SAM, GTF and GFF format.
-        '''
-        converters={ None:lambda x:x,'any':lambda x: IO.AnyToBed(x,fidx),'bed':Bed, 'gene':GeneBed, 'tab':GeneBed, 'genepred':GeneBed}
-        # converters.extend( {'bowtie':BowtieToBed,'soap':SOAPToBed} )
-        readers={'fasta': lambda x: IO.SeqReader(x,'fasta'),'fastq':lambda x: IO.SeqReader(x,'fastq'),'wig':lambda x: IO.WigReader(x,'wig')}
-        # readers.extend( {'gff':IO.GFFReader,'gtf':IO.GTFReader} )
-        ......</code>
+    '''
+    Read most of the iterative biological files into Python objects.
+    Usage:
+        for item in IO.BioReader(infile, sep="\t", skip=10, mask="#"):
+            print item
+    Parameters:
+        ftype: default(None), Bed, Gene/GeneBed/Tab/GenePred, wig/bigwig and sam/bam. Convert line(s) into an object or a vector of strings.
+        sep: character that separate each column, default("\t").
+        skip: numeric, default 0. Skip first n lines.
+        mask: character, default "#". Mask lines start with "#".
+    Output:
+        By default, it returns a vector of strings split by 'sep'.
+        For any text file has at least chrom, start and stop, the 'ftype' can be provided as the indices of the Bed elements, such as "2;3;1;-;4;6". "-" indicates missing values.
+        Other file types are converted to Python objects such Bed, GeneBed and SAM.
+        NOTE: Set "ftype= None" for any text files if you don't want to convert them to objects, such as SAM, GTF and GFF format.
+    '''
+    converters={ None:lambda x:x,'any':lambda x: IO.AnyToBed(x,fidx),'bed':Bed, 'gene':GeneBed, 'tab':GeneBed, 'genepred':GeneBed}
+    # converters.extend( {'bowtie':BowtieToBed,'soap':SOAPToBed} )
+    readers={'fasta': lambda x: IO.SeqReader(x,'fasta'),'fastq':lambda x: IO.SeqReader(x,'fastq'),'wig':lambda x: IO.WigReader(x,'wig')}
+    # readers.extend( {'gff':IO.GFFReader,'gtf':IO.GTFReader} )
+    ......</code>
 </pre>
 
 # Table files
