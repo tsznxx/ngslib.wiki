@@ -27,8 +27,7 @@ Definition of **FastaFile** class:
    6 lines:     def __init__(self,fname=USERHOME+"/Data/hg19/hg19.fa"):---------
    6 lines:     def getSeq(self,chrom,start=None,stop=None,strand="+"):---------
    5 lines:     def close(self):------------------------------------------------
-   4 lines:     def __del__(self):----------------------------------------------
- </code>
+   4 lines:     def __del__(self):---------------------------------------------- </code>
 </pre>
 
 **Example:** get sequences from fa file. 
@@ -40,8 +39,7 @@ Note: **FastaFile** will create an index for the fasta file like *.fa.fai when t
 fio=FastaFile("test.fa")
 seq = fio.getSeq(chrom="K12",start=100,stop=200,strand="+")
 print seq
-fio.close() # file will be closed automatically if forget to close it here.
-</code>
+fio.close() # file will be closed automatically if forget to close it here.</code>
 </pre>
 Output:
 <pre>
