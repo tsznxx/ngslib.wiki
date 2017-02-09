@@ -7,7 +7,7 @@
 
 Definition of **BioReader** class:
 <pre>
-<code>    def BioReader(infile,ftype=None, **kwargs):
+<code>def BioReader(infile,ftype=None, **kwargs):
         '''
         Read most of the iterative biological files into Python objects.
         Usage:
